@@ -79,10 +79,10 @@ ul {
     border-radius: 8px;
 }
 .profile-image img {
-    width: 250px;
-    height: 250px;
+    width: 150px;
+    height: 150px;
     object-fit: cover;
-    border-radius: 0%;
+    border-radius: 50%;
 }
 
 a {
